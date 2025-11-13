@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/tedysuwega/Workspace/MyProject/dotnet-maui-example/MonkeyApp/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/tedysuwega/Workspace/MyProject/dotnet-maui-example/MonkeyApp/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/MonkeyApp.app

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell
+    x:Class="MonkeyApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MonkeyApp"
+    xmlns:views="clr-namespace:MonkeyApp.Views"
+    FlyoutBehavior="Disabled">
+
+
+
+    <Shell.Resources>
+        <ResourceDictionary>
+            <Style ApplyToDerivedTypes="True" TargetType="Shell">
+                <Setter Property="Shell.BackgroundColor" Value="{StaticResource Primary}" />
+                <Setter Property="Shell.ForegroundColor" Value="{OnPlatform WinUI={StaticResource Primary}, Default=White}" />
+                <Setter Property="Shell.TitleColor" Value="White" />
+                <Setter Property="Shell.DisabledColor" Value="#B4FFFFFF" />
+                <Setter Property="Shell.UnselectedColor" Value="{AppThemeBinding Dark=#95FFFFFF, Light=#95000000}" />
+                <Setter Property="Shell.NavBarHasShadow" Value="False" />
+                <Setter Property="Shell.TabBarBackgroundColor" Value="{AppThemeBinding Dark={StaticResource DarkBackground}, Light={StaticResource LightBackground}}" />
+                <Setter Property="Shell.TabBarForegroundColor" Value="{AppThemeBinding Dark={StaticResource LightBackground}, Light={StaticResource DarkBackground}}" />
+                <Setter Property="Shell.TabBarTitleColor" Value="{AppThemeBinding Dark={StaticResource LightBackground}, Light={StaticResource DarkBackground}}" />
+                <Setter Property="Shell.TabBarUnselectedColor" Value="{AppThemeBinding Dark=#95FFFFFF, Light=#95000000}" />
+            </Style>
+        </ResourceDictionary>
+    </Shell.Resources>
+
+
+
+    <ShellContent
+        Title="Monkeys"
+        ContentTemplate="{DataTemplate views:StartingPage}"
+        Route="StartingPage"
+        Shell.NavBarIsVisible="true" />
+
+    <ShellContent
+        Title="MainPage"
+        ContentTemplate="{DataTemplate views:MainPage}"
+        Route="MainPage"
+        Shell.NavBarIsVisible="true" />
+
+</Shell>
+
+
+
+<!-- <?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MonkeyApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MonkeyApp"
+    Shell.FlyoutBehavior="Disabled"
+    Title="MonkeyApp">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>-->
